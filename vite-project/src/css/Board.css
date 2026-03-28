@@ -1,0 +1,375 @@
+/* components/css/Board.css */
+.board {
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    color: white;
+    min-height: 600px;
+}
+
+.board h2 {
+    margin: 0 0 20px 0;
+    font-size: 28px;
+    text-align: center;
+}
+
+.board-toolbar {
+    margin: 12px 0 16px;
+}
+
+.board-toggle-btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #f59e0b, #f97316);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.board-assets-panel {
+    margin-bottom: 18px;
+    padding: 16px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.9);
+    color: white;
+}
+
+.board-assets-panel h3 {
+    margin: 0 0 12px;
+    color: #fbbf24;
+}
+
+.board-assets-table-wrap {
+    overflow-x: auto;
+}
+
+.board-assets-table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+}
+
+.board-assets-table th,
+.board-assets-table td {
+    padding: 10px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    text-align: center;
+}
+
+.board-assets-table th {
+    background: rgba(255, 255, 255, 0.08);
+    color: #93c5fd;
+}
+
+.board-assets-table td:first-child {
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+.board-header {
+    margin-bottom: 24px;
+}
+
+.timer-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.timer-display {
+    font-size: 36px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 2px;
+    color: #fbbf24;
+    min-width: 140px;
+}
+
+.start-btn {
+    padding: 10px 24px;
+    font-size: 16px;
+    font-weight: 700;
+    background: #4ade80;
+    color: #1a1a2e;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.start-btn:hover {
+    background: #22c55e;
+    transform: translateY(-2px);
+}
+
+.speed-control {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-left: auto;
+}
+
+.speed-label {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1.5px solid rgba(255, 255, 255, 0.25);
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.15s, border-color 0.15s;
+    user-select: none;
+}
+
+.speed-label input[type="radio"] {
+    display: none;
+}
+
+.speed-label.active {
+    background: rgba(251, 191, 36, 0.3);
+    border-color: #fbbf24;
+    color: #fbbf24;
+}
+
+.speed-label:hover:not(.active) {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.board-info-row {
+    margin-top: 8px;
+}
+
+.info-share-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #0ea5e9, #0284c7);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.info-share-btn:disabled {
+    background: #64748b;
+    cursor: not-allowed;
+}
+
+.time-progress-bar {
+    height: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.time-progress-fill {
+    height: 100%;
+    background: #4ade80;
+    border-radius: 5px;
+    transition: width 0.8s linear;
+}
+
+.price-board {
+    margin: 30px 0;
+}
+
+.price-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.price-card {
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.price-card:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-5px);
+}
+
+.company-name {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #fbbf24;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #86efac;
+    word-break: break-word;
+}
+
+.variations-info {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.variations-info h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #fbbf24;
+}
+
+.variation-table-wrap {
+    overflow-x: auto;
+}
+
+.variation-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 420px;
+}
+
+.variation-table th,
+.variation-table td {
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    padding: 8px 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.variation-table th {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fbbf24;
+    font-weight: 700;
+}
+
+.variation-table td:first-child {
+    font-weight: 700;
+    color: #93c5fd;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.change-cell.up {
+    color: #4ade80;
+    font-weight: 700;
+}
+
+.change-cell.down {
+    color: #f87171;
+    font-weight: 700;
+}
+
+.change-cell.flat {
+    color: #e5e7eb;
+}
+
+.variations-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.variation-item {
+    background: rgba(255, 255, 255, 0.1);
+    border-left: 4px solid rgba(255, 255, 255, 0.5);
+    padding: 10px 15px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.variation-item .time {
+    font-weight: bold;
+    color: #93c5fd;
+    min-width: 40px;
+}
+
+.variation-item .company {
+    font-weight: bold;
+    color: #fca5a5;
+    min-width: 40px;
+    text-align: center;
+}
+
+.variation-item .change {
+    min-width: 80px;
+    text-align: right;
+    font-weight: bold;
+}
+
+.variation-item .change.up {
+    color: #4ade80;
+}
+
+.variation-item .change.down {
+    color: #f87171;
+}
+
+.time-control {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.time-control button,
+.time-control select {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.9);
+    color: #667eea;
+    transition: all 0.3s ease;
+}
+
+.time-control button:hover {
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.time-control select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg fill='%23667eea' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 5px center;
+    padding-right: 30px;
+}
+
+/* 스크롤바 스타일 */
+.variations-info::-webkit-scrollbar {
+    width: 8px;
+}
+
+.variations-info::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.variations-info::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+.variations-info::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}

@@ -1,0 +1,6 @@
+li.ready::marker{
+    color: green;
+}
+li.wait::marker{
+    color:red;
+}

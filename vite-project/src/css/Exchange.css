@@ -1,0 +1,215 @@
+/* css/Exchange.css */
+.exchange {
+    background: rgba(0, 0, 0, 0.55);
+    border: 2px solid rgba(251, 191, 36, 0.5);
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 16px;
+    color: white;
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.exchange-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.exchange-header h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #fbbf24;
+}
+
+.exchange-timer {
+    font-size: 16px;
+    font-weight: 600;
+    color: #86efac;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.exchange-timer.urgent {
+    color: #f87171;
+    animation: blink 0.8s linear infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
+
+.exchange-leave-btn {
+    margin-left: auto;
+    padding: 6px 16px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.exchange-leave-btn:hover {
+    background: #dc2626;
+}
+
+.exchange-assets-bar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    background: rgba(255, 255, 255, 0.06);
+    padding: 8px 14px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.assets-money {
+    font-weight: 700;
+    color: #fbbf24;
+    font-size: 15px;
+}
+
+.assets-stock-chip {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.exchange-trade-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.exchange-trade-table th,
+.exchange-trade-table td {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 8px 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.exchange-trade-table th {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fbbf24;
+    font-weight: 700;
+}
+
+.company-col {
+    width: 10%;
+    font-weight: 700;
+    color: #93c5fd;
+    font-size: 16px;
+}
+
+.price-col {
+    font-weight: 700;
+    color: #86efac;
+}
+
+.holding-col {
+    width: 15%;
+    color: #e5e7eb;
+}
+
+.qty-input {
+    width: 60px;
+    padding: 4px 6px;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 14px;
+    text-align: center;
+}
+
+.qty-input:focus {
+    outline: none;
+    border-color: #fbbf24;
+}
+
+.buy-btn {
+    padding: 5px 14px;
+    background: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.buy-btn:hover {
+    background: #16a34a;
+}
+
+.buy-all-btn {
+    padding: 5px 14px;
+    background: #0ea5e9;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.buy-all-btn:hover {
+    background: #0284c7;
+}
+
+.sell-btn {
+    padding: 5px 14px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.sell-btn:hover {
+    background: #dc2626;
+}
+
+.sell-all-btn {
+    padding: 5px 14px;
+    background: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.sell-all-btn:hover {
+    background: #6d28d9;
+}
+
+.buy-btn:disabled,
+.buy-all-btn:disabled,
+.sell-btn:disabled,
+.sell-all-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    filter: grayscale(0.25);
+}
+
+.buy-btn:disabled:hover,
+.buy-all-btn:disabled:hover,
+.sell-btn:disabled:hover,
+.sell-all-btn:disabled:hover {
+    background: inherit;
+}

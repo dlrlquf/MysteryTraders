@@ -1,0 +1,88 @@
+/* 전체 컨테이너 */
+.join-container {
+    width: 260px;
+    margin: 80px auto;
+    padding: 20px;
+    background: #1f1f1f;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.35);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    color: #fff;
+    font-family: 'Pretendard', sans-serif;
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* 입력박스 */
+.join-input {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background-color: #2b2b2b;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.join-input::placeholder {
+    color: #aaa;
+}
+
+.join-input:focus {
+    border-color: #6d9eff;
+    background-color: #242424;
+}
+
+/* 에러 메시지 */
+.error-text {
+    color: #ff6d6d;
+    font-size: 13px;
+    margin-top: -10px;
+    padding-left: 4px;
+}
+
+/* 버튼 */
+.join-button {
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: none;
+    background: #6d9eff;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.join-button:hover {
+    background: #8ab0ff;
+}
+
+/* 비활성화 버튼 */
+.join-button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* '방 만들기' 버튼은 특별 스타일 */
+.create-room-btn {
+    background: #64e464;
+}
+
+.create-room-btn:hover {
+    background: #7bf07b;
+}
+
+/* 애니메이션 */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.available-rooms {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+}

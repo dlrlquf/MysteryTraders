@@ -1,0 +1,96 @@
+.host-settings-panel {
+    margin: 0 0 16px;
+    padding: 14px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.08);
+    border: 1px solid rgba(15, 23, 42, 0.16);
+}
+
+.host-settings-panel h3 {
+    margin: 0 0 10px;
+}
+
+.host-settings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+}
+
+.host-settings-grid label {
+    display: flex;
+    flex-direction: column;
+    column-count: 4;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.host-settings-grid input,
+.host-settings-grid select {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+}
+
+.host-settings-preview {
+    margin: 10px 0 0;
+    font-size: 14px;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+li::marker{
+    font-size: 14px;
+}
+
+li.ready::marker{
+    font-size: 14px;
+    color: greenyellow;
+}
+li.waiting::marker{
+    font-size: 14px;
+    color: red;
+}
+
+.host-qr-panel {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 18px;
+    padding: 14px;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+}
+
+.host-qr-title {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.host-join-link {
+    max-width: 320px;
+    font-size: 12px;
+    word-break: break-all;
+    color: #1d4ed8;
+    text-decoration: none;
+}
+
+.host-copy-button {
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    background: #0f172a;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.host-copy-message {
+    margin: 0;
+    font-size: 12px;
+    color: #16a34a;
+}
